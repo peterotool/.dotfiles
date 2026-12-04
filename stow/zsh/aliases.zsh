@@ -18,19 +18,14 @@ alias gc='gcloud beta interactive'
 alias sw='bash ~/.local/scripts/gcloud-switch-account.sh'
 
 
-# Chronological Git history view
-# Best for daily development, code reviews, and understanding recent activity.
-# Preserves graph readability while showing commits mostly in time order.
-alias glog="git log --all --graph --decorate=short --date-order \
---pretty=format:'%C(auto)%h%Creset %C(yellow)%d%Creset %s %C(green)(%cr)%Creset %C(blue)<%an>%Creset' \
---abbrev-commit --date=relative"
+# Git history: compact graph with relative date and author
+_git_log_fmt='%C(yellow)%h%Creset %C(green)%as%Creset %C(blue)%<(16,trunc)%al%Creset%C(auto)%d%Creset %s'
 
-# Topology-first Git branch tree
-# Best for debugging merges, rebases, and understanding branch ancestry.
-# Strictly preserves branch topology and merge relationships.
-alias gtop="git log --all --graph --decorate=short --topo-order \
---pretty=format:'%C(auto)%h%Creset %C(red)%d%Creset %s %C(green)(%cr)%Creset %C(blue)<%an>%Creset' \
---abbrev-commit --date=relative"
+# Chronological: daily review of recent activity across all branches
+alias gl="git log --all --graph --date-order --pretty=format:'$_git_log_fmt'"
+
+# Topology: merges, rebases and branch ancestry
+alias gt="git log --all --graph --topo-order --pretty=format:'$_git_log_fmt'"
 
 
 # Recursively delete `.DS_Store` files
