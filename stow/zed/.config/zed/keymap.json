@@ -10,43 +10,42 @@
             "ctrl-j": "workspace::ActivatePaneDown",
             "ctrl-k": "workspace::ActivatePaneUp",
             "ctrl-alt-t": "workspace::NewCenterTerminal",
-            "ctrl-alt-b": "tab_switcher::Toggle",
+            "ctrl-tab": "tab_switcher::Toggle",
             "cmd-.": "projects::OpenRecent",
             "cmd-alt-f": "text_finder::Toggle",
+            "cmd-p": null
             // "cmd-r": [
             //     "task::Spawn",
             //     {
             //         "task_name": "r/python",
             //     },
             // ],
-        },
+        }
     },
     {
-        "context": "EmptyPane || ProjectPanel",
+        "context": "EmptyPane || ProjectPanel || MarkdownPreview",
         "bindings": {
             "ctrl-h": "workspace::ActivatePaneLeft",
             "ctrl-j": "workspace::ActivatePaneDown",
             "ctrl-k": "workspace::ActivatePaneUp",
             "ctrl-l": "workspace::ActivatePaneRight",
             "ctrl-alt-t": "workspace::NewCenterTerminal",
-            "ctrl-alt-b": "tab_switcher::Toggle",
-            "cmd-.": "projects::OpenRecent",
-            "cmd-alt-f": "text_finder::Toggle",
-        },
+            "ctrl-tab": "tab_switcher::Toggle",
+            "cmd-.": "projects::OpenRecent"
+        }
     },
     {
-        "context": "(EmptyPane || ProjectPanel) && vim_mode != insert",
+        "context": "(EmptyPane || ProjectPanel || MarkdownPreview) && vim_mode != insert",
         "bindings": {
             "space s g": "text_finder::Toggle",
-            "space s f": "file_finder::Toggle",
-        },
+            "space s f": "file_finder::Toggle"
+        }
     },
     {
-        "context": "Pane",
+        "context": "MarkdownPreview",
         "bindings": {
-            // "ctrl-tab": "pane::ActivateNextItem",
-            "ctrl-shift-tab": "pane::ActivatePreviousItem",
-        },
+            "space q": "pane::CloseActiveItem"
+        }
     },
     {
         "context": "VimControl && !menu",
@@ -79,15 +78,15 @@
             "ctrl-h": "workspace::ActivatePaneLeft",
             "ctrl-l": "workspace::ActivatePaneRight",
             "ctrl-j": "workspace::ActivatePaneDown",
-            "ctrl-k": "workspace::ActivatePaneUp",
-        },
+            "ctrl-k": "workspace::ActivatePaneUp"
+        }
     },
     {
         // Editor-level default for cmd-alt-f (buffer search) takes precedence over Workspace
         "context": "Editor",
         "bindings": {
-            "cmd-alt-f": "text_finder::Toggle",
-        },
+            "cmd-alt-f": "text_finder::Toggle"
+        }
     },
     {
         "context": "Terminal",
@@ -95,21 +94,21 @@
             "ctrl-h": "workspace::ActivatePaneLeft",
             "ctrl-l": "workspace::ActivatePaneRight",
             "ctrl-j": "workspace::ActivatePaneDown",
-            "ctrl-k": "workspace::ActivatePaneUp",
-        },
+            "ctrl-k": "workspace::ActivatePaneUp"
+        }
     },
     {
         "context": "Editor && vim_mode == visual && !VimWaiting && !VimObject",
         "bindings": {
             "shift-j": "editor::MoveLineDown",
             "shift-k": "editor::MoveLineUp",
-            "shift-s": "vim::PushAddSurrounds",
-        },
+            "shift-s": "vim::PushAddSurrounds"
+        }
     },
     {
         "context": "vim_mode == insert",
         "bindings": {
-            "cmd-/": "editor::ToggleComments",
-        },
-    },
+            "cmd-/": "editor::ToggleComments"
+        }
+    }
 ]
