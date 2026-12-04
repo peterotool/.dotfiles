@@ -114,6 +114,8 @@ brew install stow && echo "manages dotfiles and symlinked configurations"
 brew install ffmpeg && echo "record, convert, and stream audio and video"
 brew install handbrake && echo "open-source video transcoder"
 brew install imagemagick && echo "enables SVG, font, HEIC, and JPEG XL previews"
+# Used by snacks.picker (snacks.image in nvim) to preview the first page of PDFs
+brew install ghostscript && echo "PostScript/PDF interpreter (PDF previews in snacks.picker)"
 brew install mpv && echo "minimal media player"
 brew install --cask iina && echo "native macOS media player built on mpv (shows up in Finder's Open With)"
 brew install poppler && echo "PDF rendering library (for previewing PDFs)"
