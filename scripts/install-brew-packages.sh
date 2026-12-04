@@ -88,6 +88,7 @@ brew install --cask bruno && echo "open-source API explorer and tester"
 # ── Search, Navigation & Terminal Utilities ──────────────────────────────────
 brew install fzf && echo "interactive fuzzy finder for command-line search"
 brew install television && echo "general-purpose fuzzy finder TUI"
+# [snacks.nvim] fd and ripgrep power snacks.picker files/grep in nvim
 brew install fd && echo "simple, fast, user-friendly alternative to find"
 brew install ripgrep && echo "fast recursive search tool (grep alternative)"
 brew install zoxide && echo "smarter, faster cd command for quick directory jumping"
@@ -113,8 +114,9 @@ brew install stow && echo "manages dotfiles and symlinked configurations"
 # ── Media & Documents ────────────────────────────────────────────────────────
 brew install ffmpeg && echo "record, convert, and stream audio and video"
 brew install handbrake && echo "open-source video transcoder"
+# [snacks.nvim] Also used by snacks.image in nvim to convert/preview images (SVG, JPG, PDF…)
 brew install imagemagick && echo "enables SVG, font, HEIC, and JPEG XL previews"
-# Used by snacks.picker (snacks.image in nvim) to preview the first page of PDFs
+# [snacks.nvim] Used by snacks.image (via ImageMagick) to preview the first page of PDFs in snacks.picker
 brew install ghostscript && echo "PostScript/PDF interpreter (PDF previews in snacks.picker)"
 brew install mpv && echo "minimal media player"
 brew install --cask iina && echo "native macOS media player built on mpv (shows up in Finder's Open With)"
